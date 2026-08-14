@@ -5,7 +5,7 @@ import { ContentCard } from '../components/ContentCard'
 import { Alert, BrainlyLogo, Button, Field } from '../components/ui'
 import { createContent, deleteContent, listContent } from '../lib/api'
 import type { Content } from '../lib/api'
-import { useAuth } from '../lib/auth'
+import { useAuth } from '../lib/auth-context'
 
 export function Dashboard() {
   const navigate = useNavigate()

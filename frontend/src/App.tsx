@@ -3,7 +3,7 @@ import type { ReactElement } from 'react'
 import { Dashboard } from './pages/Dashboard'
 import { SignIn } from './pages/SignIn'
 import { SignUp } from './pages/SignUp'
-import { useAuth } from './lib/auth'
+import { useAuth } from './lib/auth-context'
 
 function RequireAuth({ children }: { children: ReactElement }) {
   const { isAuthenticated } = useAuth()
