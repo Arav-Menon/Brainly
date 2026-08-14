@@ -19,7 +19,7 @@ export function AuthLayout({
   footer: ReactNode
 }) {
   return (
-    <div className="app-backdrop min-h-full px-4 py-10 sm:px-6 lg:px-10">
+    <div className="app-backdrop flex min-h-full items-center px-4 py-10 sm:px-6 lg:px-10">
       <div className="mx-auto grid w-full max-w-5xl items-center gap-10 lg:grid-cols-2">
         <section className="hidden lg:block">
           <BrainlyLogo />
